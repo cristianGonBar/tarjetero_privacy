@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Finvia</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1850 0%, #2d1b8a 35%, #5b21b6 70%, #7c3aed 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 6px; }
+    header p  { opacity: .75; font-size: .95rem; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #5b21b6;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #ede9fe;
+    }
+
+    p  { margin-bottom: 12px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin-bottom: 6px; }
+
+    .chip {
+      display: inline-block;
+      background: #ede9fe;
+      color: #5b21b6;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: .8rem;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .highlight {
+      background: #f5f3ff;
+      border-left: 3px solid #7c3aed;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+
+    a { color: #7c3aed; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: .82rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Política de Privacidad</h1>
+  <p>Finvia &nbsp;·&nbsp; Vigente desde el 1 de junio de 2026</p>
+</header>
+
+<main>
+
+  <div class="highlight">
+    <strong>Resumen en una línea:</strong> Finvia no accede a tu banco, no almacena contraseñas
+    y todos tus datos financieros viven en tu propio dispositivo.
+  </div>
+
+  <!-- 1 -->
+  <h2>1. Quién desarrolla esta app</h2>
+  <p>
+    Finvia es una aplicación móvil desarrollada de forma independiente por una sola persona.
+    No es una empresa ni una institución financiera. La marca <strong>Finvia</strong> identifica
+    al producto, no a una organización jurídica.
+  </p>
+  <p>
+    La app no tiene acceso a tus cuentas bancarias y no realiza transacciones en tu nombre.
+  </p>
+  <p>
+    Para cualquier consulta relacionada con esta política puedes escribir a:
+    <a href="mailto:TU-CORREO@gmail.com">TU-CORREO@gmail.com</a>
+  </p>
+
+  <!-- 2 -->
+  <h2>2. Qué información registras en la app</h2>
+  <p>
+    La app te permite registrar de forma manual la siguiente información:
+  </p>
+  <ul>
+    <li>Nombre o alias de tus tarjetas de crédito</li>
+    <li>Límite de crédito, día de corte y días para el pago</li>
+    <li>Movimientos: monto, fecha, descripción y tipo (gasto / pago / MSI)</li>
+  </ul>
+  <p>
+    <strong>Finvia no solicita, no lee ni almacena:</strong> contraseñas bancarias,
+    NIP, números de tarjeta completos, CVV, ni ninguna credencial de acceso a servicios financieros.
+  </p>
+
+  <!-- 3 -->
+  <h2>3. Dónde se guardan tus datos</h2>
+
+  <p><span class="chip">Local</span> <strong>Base de datos en tu dispositivo</strong></p>
+  <p>
+    Toda la información que ingresas se almacena localmente en tu teléfono mediante
+    una base de datos cifrada (Isar). Nadie más tiene acceso a estos datos mientras
+    no actives la sincronización.
+  </p>
+
+  <p><span class="chip">Nube opcional</span> <strong>Sincronización con Supabase</strong></p>
+  <p>
+    Si activas la sincronización entre dispositivos, tus datos se respaldan en
+    servidores de <a href="https://supabase.com/privacy" target="_blank">Supabase</a>
+    (infraestructura en la nube). La conexión se realiza con una cuenta anónima —
+    no necesitas correo ni contraseña. Los datos transmitidos están cifrados en tránsito (HTTPS)
+    y en reposo.
+  </p>
+  <p>
+    Puedes eliminar tu cuenta y todos tus datos en la nube desde
+    <strong>Ajustes → Cerrar sesión → Eliminar datos</strong>.
+  </p>
+
+  <!-- 4 -->
+  <h2>4. Suscripciones y pagos</h2>
+  <p>
+    Finvia ofrece funciones premium mediante suscripción gestionada por
+    <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat</a>
+    y procesada directamente por Google Play o App Store.
+    Finvia <strong>nunca recibe ni almacena</strong> datos de tu tarjeta de crédito o método de pago —
+    esa información la maneja exclusivamente la tienda de apps y RevenueCat bajo sus propias políticas.
+  </p>
+
+  <!-- 5 -->
+  <h2>5. Notificaciones locales</h2>
+  <p>
+    Con tu permiso, la app programa recordatorios locales (fecha de corte, fecha límite de pago)
+    directamente en tu dispositivo. Estas notificaciones no pasan por ningún servidor externo
+    y no recopilan información tuya.
+  </p>
+
+  <!-- 6 -->
+  <h2>6. Analítica y rastreo</h2>
+  <p>
+    Finvia <strong>no utiliza</strong> herramientas de analítica de terceros (Firebase Analytics,
+    Mixpanel, Amplitude, etc.), ni SDKs de publicidad, ni píxeles de rastreo.
+    No compartimos información de comportamiento con anunciantes.
+  </p>
+
+  <!-- 7 -->
+  <h2>7. Permisos que solicita la app</h2>
+  <ul>
+    <li><strong>Notificaciones</strong> — para enviarte recordatorios de pago y corte.</li>
+    <li><strong>Alarmas exactas</strong> (Android 12+) — para que las alertas lleguen a la hora programada.</li>
+    <li><strong>Biometría / PIN</strong> — opcional, para bloquear el acceso a la app con huella o Face ID. La credencial biométrica nunca sale del dispositivo.</li>
+    <li><strong>Internet</strong> — únicamente para la sincronización opcional con Supabase y para procesar la suscripción.</li>
+  </ul>
+
+  <!-- 8 -->
+  <h2>8. Menores de edad</h2>
+  <p>
+    Finvia está dirigida a personas mayores de 18 años. No recopilamos de forma
+    intencionada información de menores. Si detectas que un menor ha usado la app,
+    escríbenos para eliminar sus datos.
+  </p>
+
+  <!-- 9 -->
+  <h2>9. Tus derechos</h2>
+  <p>Tienes derecho a:</p>
+  <ul>
+    <li><strong>Acceder</strong> a tus datos — están visibles directamente en la app.</li>
+    <li><strong>Eliminar</strong> tus datos — desde Ajustes → Cerrar sesión, o desinstalando la app.</li>
+    <li><strong>Portabilidad</strong> — puedes exportar tus movimientos a PDF desde la app.</li>
+    <li><strong>Revocar permisos</strong> — desde la configuración de tu dispositivo en cualquier momento.</li>
+  </ul>
+
+  <!-- 10 -->
+  <h2>10. Cambios a esta política</h2>
+  <p>
+    Si realizamos cambios materiales a esta política, lo notificaremos mediante
+    una actualización en la tienda de apps. La fecha de vigencia al inicio de este
+    documento siempre refleja la versión más reciente.
+  </p>
+
+  <!-- 11 -->
+  <h2>11. Contacto</h2>
+  <p>
+    Para preguntas, solicitudes de eliminación de datos o cualquier inquietud sobre
+    tu privacidad:
+  </p>
+  <p>
+    <strong>Correo:</strong> <a href="mailto:TU-CORREO@gmail.com">TU-CORREO@gmail.com</a>
+  </p>
+
+</main>
+
+<footer>
+  &copy; 2026 Finvia. Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
